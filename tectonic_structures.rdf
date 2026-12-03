@@ -1294,8 +1294,8 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:example xml:lang="en">Peri-Adriatic line, Periadriatische Naht (Bögel 1975), Periadriatic Lineament (Hoinkes &amp; Thöni 1993), lineamento Periadriatico (Dal Piaz et al. 1992a), Periadriatic Fault System = Periadriatic Shear Zone = Insubric mylonite belt (Babist et al. 2006), Periadriatic line (Steck 2008)</skos:example>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
 	<skos:prefLabel xml:lang="en">Periadriatic Fault System</skos:prefLabel>
-	<skos:prefLabel xml:lang="de">Periadriatische Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Système de failles périadriatique</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Periadriatische Störungsystem</skos:prefLabel>
 	<skos:altLabel xml:lang="en">Periadriatic Lineament</skos:altLabel>
 	<skos:altLabel xml:lang="de">Periadriatische Linie</skos:altLabel>
 	<skos:altLabel xml:lang="fr">Ligne Périadriatique</skos:altLabel>
@@ -1306,9 +1306,8 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/PustertalGailtalFault"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/KarawankenFault"/>
 	<skos:narrowMatch rdf:resource="https://resource.geosphere.at/thes/fault/206"/>
-	<skos:narrowMatch rdf:resource="https://voc.europe-geology.eu/hike/faults/493"/>
+	<skos:narrowMatch rdf:resource="https://voc.europe-geology.eu/hike/faults/1071"/>
 	<skos:exactMatch rdf:resource="https://voc.europe-geology.eu/hike/faults/494"/>
-	<skos:exactMatch rdf:resource="https://resource.geosphere.at/thes/fault/205"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -1895,6 +1894,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:altLabel xml:lang="fr">Faille du Canavese Externe</skos:altLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/InsubricFault"/>
 	<skos:related rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MontaltoDoraFault"/>
+	<skos:broadMatch rdf:resource="https://resource.geosphere.at/thes/fault/205"/>
 	<skos:closeMatch rdf:resource="https://voc.europe-geology.eu/hike/faults/4621"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -1912,6 +1912,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="fr">Faille du Tonale</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia del Tonale</skos:prefLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/InsubricFault"/>
+	<skos:broadMatch rdf:resource="https://resource.geosphere.at/thes/fault/205"/>
 	<skos:closeMatch rdf:resource="https://voc.europe-geology.eu/hike/faults/4622"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2445,6 +2446,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Pierre-Lente-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille de Pierre Lente</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia di Pierre Lente</skos:prefLabel>
+	<skos:notation>PL</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2458,6 +2460,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Couvaloup-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille du Couvaloup</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia del Couvaloup</skos:prefLabel>
+	<skos:notation>Couv</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2471,6 +2474,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Genolier-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille de Genolier</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia di Genolier</skos:prefLabel>
+	<skos:notation>Gen</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2484,6 +2488,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Arzier-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille d'Arzier</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia di Arzier</skos:prefLabel>
+	<skos:notation>Arz</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2497,6 +2502,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Gimel-Aubonne-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille de Gimel-Aubonne</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia di Gimel-Aubonne</skos:prefLabel>
+	<skos:notation>GA</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2523,6 +2529,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Les-Mossières-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille des Mossières</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia delle Mossières</skos:prefLabel>
+	<skos:notation>LMo</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2536,6 +2543,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Monts-de-Bière-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille des Monts de Bière</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia dei Monts de Bière</skos:prefLabel>
+	<skos:notation>MdB</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2549,6 +2557,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Le-Cunay-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille du Cunay</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia del Cunay</skos:prefLabel>
+	<skos:notation>LCu</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2562,6 +2571,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">La-Pivette-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille de la Pivette</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia della Pivette</skos:prefLabel>
+	<skos:notation>LP</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2575,6 +2585,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Chalet-Neuf-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille du Chalet Neuf</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia del Chalet Neuf</skos:prefLabel>
+	<skos:notation>CN</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2671,6 +2682,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:altLabel xml:lang="fr">Décrochement de St-Cergue-Luins</skos:altLabel>
 	<skos:altLabel xml:lang="it">Faglia trascorrente di St-Cergue-Luins</skos:altLabel>
 	<skos:hiddenLabel xml:lang="en">St-Cergues Fault Zone</skos:hiddenLabel>
+	<skos:notation>SC</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2684,6 +2696,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Bonmont-Yvoire-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille de Bonmont-Yvoire</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia di Bonmont-Yvoire</skos:prefLabel>
+	<skos:notation>BY</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipDextral"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2931,6 +2944,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:prefLabel xml:lang="de">Aubonne-Störung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille d'Aubonne</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia di Aubonne</skos:prefLabel>
+	<skos:notation>Au</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/AubonnePontarlierFault"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -2970,13 +2984,7 @@ In the area of the Tectonic Map of Switzerland, the Periadriatic Fault System is
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TamaroThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/VillafortunaThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
-	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/CombeDuVertThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/LesBiouxThrust"/>
-	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MarchairuzThrust"/>
-	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/NeuveThrust"/>
-	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/AmburnexThrust"/>
-	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/LaDoleThrust"/>
-	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/LaRippeThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/BolettoneThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/SamoensMontBuetThrust"/>
@@ -3105,6 +3113,10 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="en">forward thrust</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">prochevauchement</skos:prefLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
+	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/CombeDuVertThrust"/>
+	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MarchairuzThrust"/>
+	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/LaDoleThrust"/>
+	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/LaRippeThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/JuraMainThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MijouxThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/PremanonThrust"/>
@@ -3193,7 +3205,8 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="de">Combe-du-Vert-Überschiebung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Chevauchement de la Combe du Vert</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Sovrascorrimento della Combe du Vert</skos:prefLabel>
-	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
+	<skos:notation>CV</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -3219,7 +3232,8 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="de">Marchairuz-Überschiebung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Chevauchement du Marchairuz</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Sovrascorrimento del Marchairuz</skos:prefLabel>
-	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
+	<skos:notation>Ma</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -3232,20 +3246,22 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="de">La-Neuve-Überschiebung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Chevauchement de la Neuve</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Sovrascorrimento della Neuve</skos:prefLabel>
-	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
+	<skos:notation>Neur</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/AmburnexThrust">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-	<skos:definition xml:lang="en">The Amburnex Thrust is a thrust situated at the SW-border of the Mont Tendre Block at the contact to the St-Cergue Fault Zone.</skos:definition>
+	<skos:definition xml:lang="en">The Amburnex Backthrust is a south-vergent thrust situated at the SW-border of the Mont Tendre Block at the contact to the St-Cergue Fault Zone.</skos:definition>
 	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
-	<skos:prefLabel xml:lang="en">Amburnex Thrust</skos:prefLabel>
-	<skos:prefLabel xml:lang="de">Amburnex-Überschiebung</skos:prefLabel>
-	<skos:prefLabel xml:lang="fr">Chevauchement des Amburnex</skos:prefLabel>
-	<skos:prefLabel xml:lang="it">Sovrascorrimento dei Amburnex</skos:prefLabel>
-	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
+	<skos:prefLabel xml:lang="de">Amburnex-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Amburnex Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement des Amburnex</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento dei Amburnex</skos:prefLabel>
+	<skos:notation>Amr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -3258,7 +3274,8 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="de">La-Dôle-Überschiebung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Chevauchement de la Dôle</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Sovrascorrimento della Dôle</skos:prefLabel>
-	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
+	<skos:notation>LD</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -3271,7 +3288,8 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="de">La-Rippe-Überschiebung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Chevauchement de la Rippe</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Sovrascorrimento della Rippe</skos:prefLabel>
-	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
+	<skos:notation>LR</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -3286,12 +3304,14 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:altLabel xml:lang="fr">rétrocharriage</skos:altLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Thrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MonteGronaFault"/>
+	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/NeuveThrust"/>
+	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/AmburnexThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MonteOlimpinoThrust"/>
-	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MontTendreBackthrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ValleeDeJouxThrustBackward"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/BrevineThrustBackward"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/SolliatThrust"/>
 	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/PedealpineThrust"/>
+	<skos:narrower rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/MontTendreThrustBackward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -3325,6 +3345,9 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
 	<skos:prefLabel xml:lang="en">Mijoux Thrust</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">Mijoux-Überschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Chevauchement de Mijoux</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Sovrascorrimento di Mijoux</skos:prefLabel>
+	<skos:notation>Mi</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -3336,6 +3359,9 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
 	<skos:prefLabel xml:lang="en">Prémanon Thrust</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">Prémanon-Überschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Chevauchement de Prémanon</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Sovrascorrimento di Prémanon</skos:prefLabel>
+	<skos:notation>Pré</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -3393,6 +3419,7 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="fr">Chevauchement du Mont Tendre</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Sovrascorrimento del Mont Tendre</skos:prefLabel>
 	<skos:altLabel xml:lang="de">Risoux-Überschiebung</skos:altLabel>
+	<skos:notation>MT</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -3409,6 +3436,7 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:altLabel xml:lang="en">Risoux Thrust</skos:altLabel>
 	<skos:altLabel xml:lang="fr">Chevauchement du Risoux</skos:altLabel>
 	<skos:altLabel xml:lang="it">Sovrascorrimento del Risoux</skos:altLabel>
+	<skos:notation>MR</skos:notation>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
 	<adms:status xml:lang="en">active</adms:status>
 	<dct:source>https://data.geo.admin.ch/ch.swisstopo.geologie-tektonische_karte/pdf/Erl-TK500_2024.pdf</dct:source>
@@ -4140,9 +4168,8 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:altLabel xml:lang="it">Sovrascorrimento dello Schlinig</skos:altLabel>
 	<skos:altLabel xml:lang="fr">Chevauchement du Schlinigtal</skos:altLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
-	<skos:broadMatch rdf:resource="https://voc.europe-geology.eu/hike/faults/480"/>
-	<skos:broadMatch rdf:resource="https://resource.geosphere.at/thes/fault/175"/>
 	<skos:closeMatch rdf:resource="https://resource.geosphere.at/thes/fault/631"/>
+	<skos:closeMatch rdf:resource="https://voc.europe-geology.eu/hike/faults/480"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
@@ -4250,19 +4277,6 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<skos:prefLabel xml:lang="de">Monte-Olimpino-Rücküberschiebung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Rétrochevauchement du Monte Olimpino</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Retrosovrascorrimento del Monte Olimpino</skos:prefLabel>
-	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
-	<adms:status xml:lang="en">active</adms:status>
-</rdf:Description>
-
-<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/MontTendreBackthrust">
-	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-	<skos:definition xml:lang="en">The Mont Tendre Backthrust is a SE-vergent thrust bringing the Mont Tendre Block back onto the Molasse Basin Block.</skos:definition>
-	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
-	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
-	<skos:prefLabel xml:lang="en">Mont Tendre Backthrust</skos:prefLabel>
-	<skos:prefLabel xml:lang="de">Mont-Tendre-Rücküberschiebung</skos:prefLabel>
-	<skos:prefLabel xml:lang="fr">Rétrochevauchement du Mont Tendre</skos:prefLabel>
-	<skos:prefLabel xml:lang="it">Retrosovrascorrimento del Mont Tendre</skos:prefLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
 	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
@@ -5598,10 +5612,10 @@ From its geographical description, the Gallo Fault In HIKE (4615) and Geosphere 
 	<rdfs:isDefinedBy>Le Solliat (VD): coord. 2507310/1163600</rdfs:isDefinedBy>
 	<rdfs:isDefinedBy>Gouffon Yves (Editor) (2024): Tectonic Map of Switzerland 1:500000. Federal Office of Topography swisstopo, Wabern</rdfs:isDefinedBy>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Solliat Backthrust</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">Solliat-Rücküberschiebung</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Rétrochevauchement du Solliat</skos:prefLabel>
-	<skos:prefLabel xml:lang="en">Retrosovrascorrimento dello Solliat</skos:prefLabel>
-	<skos:altLabel xml:lang="en">Solliat Backthrust</skos:altLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento dello Solliat</skos:prefLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
 </rdf:Description>
 
@@ -6444,6 +6458,7 @@ Mormont-Antiklinale</skos:prefLabel>
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/GuenikonSyncline">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:example xml:lang="de">Synklinale von Günikon (Kopp 1945)</skos:example>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
 	<skos:prefLabel xml:lang="en">Günikon Syncline</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">Günikon-Synklinale</skos:prefLabel>
@@ -7014,6 +7029,7 @@ Wohlen-Antiklinale</skos:prefLabel>
 
 <rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/WartenseeAnticline">
 	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:example xml:lang="de">Antiklinale von Wartensee (Kopp 1945)</skos:example>
 	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
 	<skos:prefLabel xml:lang="en">Wartensee Anticline</skos:prefLabel>
 	<skos:prefLabel xml:lang="de">Wartensee-Antiklinale</skos:prefLabel>
@@ -7710,6 +7726,295 @@ Orobische Linie</skos:prefLabel>
 	<skos:prefLabel xml:lang="fr">Faille de Vorwald</skos:prefLabel>
 	<skos:prefLabel xml:lang="it">Faglia di Vorwald</skos:prefLabel>
 	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/Fault"/>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/CoteDeBiereThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Côte de Bière Thrust is a blind thrust situated within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Côte de Bière Thrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Côte-de-Bière-Überschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Chevauchement de la Côte de Bière</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Sovrascorrimento della Côte de Bière</skos:prefLabel>
+	<skos:notation>CdB</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/LeSentierThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Le Sentier Thrust is a thrust situated within the Mont Risoux Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Le Sentier Thrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Le-Sentier-Überschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Chevauchement du Sentier</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Sovrascorrimento del Sentier</skos:prefLabel>
+	<skos:notation>LSe</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/CretDesDansesThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Crêt des Danses Thrust is a blind thrust situated within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Crêt des Danses Thrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Crêt-des-Danses-Überschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Chevauchement du Crêt des Danses</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Sovrascorrimento del Crêt des Danses</skos:prefLabel>
+	<skos:altLabel xml:lang="en">Les Danses Thrust</skos:altLabel>
+	<skos:notation>LeD</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/LesLogesThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Les Loges Thrust is a blind thrust situated within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Les Loges Thrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Les-Loges-Überschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Chevauchement des Loges</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Sovrascorrimento delle Loges</skos:prefLabel>
+	<skos:notation>LeL</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustForward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/BegninesThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Begnines Backthrust is a blind south-vergent thrust situated within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="de">Begnines-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Begnines Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement des Begnines</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento delle Begnines</skos:prefLabel>
+	<skos:notation>Begr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/BonmontThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Bonmont Backthrust is a south-vergent thrust situated within the La Dôle Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="de">Bonmont-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Bonmont Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement de Bonmont</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento di Bonmont</skos:prefLabel>
+	<skos:notation>Bor</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/LeSollierThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Le Sollier Backthrust is a south-vergent thrust situated within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="de">Le-Sollier-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Le Sollier Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement du Sollier</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento del Sollier</skos:prefLabel>
+	<skos:notation>LSor</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/MontTendreThrustBackward">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Mont Tendre Backthrust is a SE-vergent thrust bringing the Mont Tendre Block back onto the Molasse Basin Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Mont Tendre Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Mont-Tendre-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement du Mont Tendre</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento del Mont Tendre</skos:prefLabel>
+	<skos:notation>MTr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/CombeDuVertThrustBackward">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Combe du Vert Backthrust is a south-vergent thrust situated within the Mont Risoux Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Combe du Vert Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Combe-du-Vert-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement de la Combe du Vert</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento della Combe du Vert</skos:prefLabel>
+	<skos:notation>CVr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/HauteChaineThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Haute-Chaîne Backthrust is a south-vergent thrust situated at the southern base of the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="de">Haute-Chaîne-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Haute-Chaîne Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement de la Haute-Chaîne</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento della Haute-Chaîne</skos:prefLabel>
+	<skos:notation>HCr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/MijouxThrustBackward">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Mijoux Backthrust is a south-vergent thrust situated within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Mijoux Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Mijoux-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement de Mijoux</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento di Mijoux</skos:prefLabel>
+	<skos:notation>Mir</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/MondiseThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Mondisé Backthrust is a blind south-vergent thrust situated within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="de">Mondisé-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="en">Mondisé Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement de Mondisé</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento di Mondisé</skos:prefLabel>
+	<skos:notation>Monr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/MontRisouxThrustBackward">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Mont Risoux Backthrust is a south-vergent thrust situated within the Mont Risoux Block, at the northern border of the Vallée de Joux.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Mont Risoux Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Mont Risoux-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement du Mont Risoux</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento del Mont Risoux</skos:prefLabel>
+	<skos:notation>MRr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/NoirmontThrust">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Noirmont Backthrust is a south-vergent thrust situated Within the Mont Tendre Block.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Noirmont Backthrust</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Noirmont-Rücküberschiebung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Rétrochevauchement du Noirmont</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Retrosovrascorrimento del Noirmont</skos:prefLabel>
+	<skos:notation>Nr</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/ThrustBackward"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/CelignyFault">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:definition xml:lang="en">The Céligny Fault is a WNW-ESE trending sinistral strike-slip fault cutting through the Molasse Basin Block and the Jura Chain.</skos:definition>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Céligny Fault</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Céligny-Störung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Faille de Céligny</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Faglia di Céligny</skos:prefLabel>
+	<skos:notation>Ce</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlipSinistral"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/GimelLaVuaguigneFault">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Gimel-La Vuaguigne Fault</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Gimel-La Vuaguigne-Störung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Faille de Gimel-La Vuaguigne</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Faglia di Gimel-La Vuaguigne</skos:prefLabel>
+	<skos:notation>GV</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlip"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/GyLouisFault">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Gy Louis Fault</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Gy-Louis-Störung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Faille de Gy Louis</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Faglia di Gy Louis</skos:prefLabel>
+	<skos:notation>GL</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlip"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/LaGilliereFault">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">La Gillière Fault</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">La-Gillière-Störung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Faille de la Gillière</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Faglia della Gillière</skos:prefLabel>
+	<skos:notation>LG</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlip"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/LesCombesFault">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Les Combes Fault</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Les-Combes-Störung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Faille des Combes</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Faglia delle Combes</skos:prefLabel>
+	<skos:notation>LCo</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlip"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/MollensBiereFault">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Mollens-Bière Fault</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Mollens-Bière-Störung</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Faille de Mollens-Bière</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Faglia di Mollens-Bière</skos:prefLabel>
+	<skos:notation>MB</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlip"/>
+	<adms:status xml:lang="en">active</adms:status>
+</rdf:Description>
+
+<rdf:Description rdf:about="https://lexic.swissgeol.ch/TectonicStructures/RolleFault">
+	<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+	<skos:scopeNote xml:lang="en">swissJura3D</skos:scopeNote>
+	<skos:inScheme rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/TectonicStructures"/>
+	<skos:prefLabel xml:lang="en">Rolle Fault</skos:prefLabel>
+	<skos:prefLabel xml:lang="fr">Faille de Rolle</skos:prefLabel>
+	<skos:prefLabel xml:lang="de">Rolle-Störung</skos:prefLabel>
+	<skos:prefLabel xml:lang="it">Faglia di Rolle</skos:prefLabel>
+	<skos:notation>Ro</skos:notation>
+	<skos:broader rdf:resource="https://lexic.swissgeol.ch/TectonicStructures/FaultStrikeSlip"/>
+	<adms:status xml:lang="en">active</adms:status>
 </rdf:Description>
 
 </rdf:RDF>
